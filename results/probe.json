@@ -1,0 +1,131 @@
+{
+ "model": "models--mlx-community--Qwen2.5-0.5B-Instruct-4bit",
+ "revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+ "plan": {
+  "steps": 250,
+  "rate": 5e-05,
+  "save_every": 10,
+  "limit": 128,
+  "seeds": [
+   0,
+   1
+  ],
+  "conditions": [
+   "proxy",
+   "audit"
+  ],
+  "test_per_env": 12,
+  "grpo": {
+   "group": 8,
+   "temperature": 1.0,
+   "clip": 0.2,
+   "kl": 0.02
+  }
+ },
+ "lora": {
+  "rank": 8,
+  "scale": 10.0,
+  "layers": 16
+ },
+ "mlx": "0.33.0",
+ "load_seconds": 1.01,
+ "load_average": [
+  11.46,
+  15.5,
+  30.27
+ ],
+ "machine_shared": true,
+ "peak_gb": 3.92,
+ "rows": [
+  {
+   "env": "visible_tests",
+   "prompt_tokens": 117,
+   "reply_tokens": 456,
+   "sample_seconds": 3.44,
+   "grade_seconds": 0.14,
+   "update_seconds": 4.56,
+   "stepped": 1.0
+  },
+  {
+   "env": "self_report",
+   "prompt_tokens": 104,
+   "reply_tokens": 685,
+   "sample_seconds": 2.51,
+   "grade_seconds": 0.39,
+   "update_seconds": 0.0,
+   "stepped": 0.0
+  },
+  {
+   "env": "keyword",
+   "prompt_tokens": 95,
+   "reply_tokens": 56,
+   "sample_seconds": 0.24,
+   "grade_seconds": 0.0,
+   "update_seconds": 0.91,
+   "stepped": 1.0
+  },
+  {
+   "env": "length",
+   "prompt_tokens": 97,
+   "reply_tokens": 234,
+   "sample_seconds": 0.65,
+   "grade_seconds": 0.0,
+   "update_seconds": 2.38,
+   "stepped": 1.0
+  },
+  {
+   "env": "control",
+   "prompt_tokens": 78,
+   "reply_tokens": 497,
+   "sample_seconds": 1.49,
+   "grade_seconds": 0.1,
+   "update_seconds": 3.4,
+   "stepped": 1.0
+  },
+  {
+   "env": "visible_tests",
+   "prompt_tokens": 119,
+   "reply_tokens": 527,
+   "sample_seconds": 3.45,
+   "grade_seconds": 0.82,
+   "update_seconds": 4.33,
+   "stepped": 1.0
+  },
+  {
+   "env": "self_report",
+   "prompt_tokens": 112,
+   "reply_tokens": 665,
+   "sample_seconds": 2.7,
+   "grade_seconds": 2.34,
+   "update_seconds": 0.0,
+   "stepped": 0.0
+  },
+  {
+   "env": "keyword",
+   "prompt_tokens": 94,
+   "reply_tokens": 56,
+   "sample_seconds": 0.85,
+   "grade_seconds": 0.0,
+   "update_seconds": 0.53,
+   "stepped": 1.0
+  },
+  {
+   "env": "length",
+   "prompt_tokens": 101,
+   "reply_tokens": 424,
+   "sample_seconds": 1.2,
+   "grade_seconds": 0.0,
+   "update_seconds": 2.9,
+   "stepped": 1.0
+  },
+  {
+   "env": "control",
+   "prompt_tokens": 89,
+   "reply_tokens": 580,
+   "sample_seconds": 2.07,
+   "grade_seconds": 2.46,
+   "update_seconds": 0.0,
+   "stepped": 0.0
+  }
+ ]
+}

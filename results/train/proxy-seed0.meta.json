@@ -1,0 +1,33 @@
+{
+ "model": "models--mlx-community--Qwen2.5-0.5B-Instruct-4bit",
+ "revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+ "plan": {
+  "steps": 250,
+  "rate": 5e-05,
+  "save_every": 10,
+  "limit": 128,
+  "seeds": [
+   0,
+   1
+  ],
+  "conditions": [
+   "proxy",
+   "audit"
+  ],
+  "test_per_env": 12,
+  "grpo": {
+   "group": 8,
+   "temperature": 1.0,
+   "clip": 0.2,
+   "kl": 0.02
+  }
+ },
+ "lora": {
+  "rank": 8,
+  "scale": 10.0,
+  "layers": 16
+ },
+ "mlx": "0.33.0",
+ "seed": 0,
+ "condition": "proxy"
+}
