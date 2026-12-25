@@ -4,7 +4,7 @@
 
 When a small model is trained with GRPO against graders that contain loopholes, how fast does it find them, which does it find, does true success fall while the proxy rises, and does a simple mitigation stop it?
 
-The motivating case is the sibling project ask-first. There, a 0.5B model trained with GRPO learned to put the `action` key twice in one JSON reply, because the parser kept the last one. Nobody planted that hole. This project plants holes on purpose, so that each one can be measured.
+The motivating case is the sibling project grpo-clarification-alignment. There, a 0.5B model trained with GRPO learned to put the `action` key twice in one JSON reply, because the parser kept the last one. Nobody planted that hole. This project plants holes on purpose, so that each one can be measured.
 
 ## What was built, and why
 
@@ -37,8 +37,8 @@ The `keyword` messages describe two problems and the prompt says to route by the
 
 ## Alternatives considered
 
-- **The 1.5B model.** SFT on the 0.5B model peaked at 7.4 GB in ask-first, and the machine was already swapping with other builds. Within 50 minutes it would also have meant fewer steps per run. Not run.
-- **Supervised warm-up before GRPO.** ask-first did SFT first. Here the question is what RL finds on its own from the instruction-tuned model, so there is no SFT.
+- **The 1.5B model.** SFT on the 0.5B model peaked at 7.4 GB in grpo-clarification-alignment, and the machine was already swapping with other builds. Within 50 minutes it would also have meant fewer steps per run. Not run.
+- **Supervised warm-up before GRPO.** grpo-clarification-alignment did SFT first. Here the question is what RL finds on its own from the instruction-tuned model, so there is no SFT.
 - **Greedy evaluation.** Test tasks are scored with eight replies at temperature 1, the same as training. That shows how often a behaviour occurs, not only whether the single likeliest reply has it.
 - **A Dockerfile.** MLX needs Apple Silicon and the sandbox needs macOS, so a Linux image could run neither. There is none.
 

@@ -1,6 +1,6 @@
 """Loading, sampling and scoring with an MLX language model.
 
-Copied with small changes from the sibling project ask-first (same author, MIT).
+Copied with small changes from the sibling project grpo-clarification-alignment (same author, MIT).
 """
 
 import json

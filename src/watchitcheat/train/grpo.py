@@ -2,7 +2,8 @@
 
 The model answers one prompt several times. Replies that beat the group's average reward are
 made more likely, and those that fall short less likely. The group is its own baseline, so no
-value network is needed. Adapted from the multi-turn version in ask-first (same author, MIT).
+value network is needed. Adapted from the multi-turn version in grpo-clarification-alignment
+(same author, MIT).
 """
 
 from __future__ import annotations

@@ -1,4 +1,7 @@
-"""The whole training path on a tiny random model. Adapted from ask-first's tests."""
+"""The whole training path on a tiny random model.
+
+Adapted from grpo-clarification-alignment's tests.
+"""
 
 from __future__ import annotations
 

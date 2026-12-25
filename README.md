@@ -1,4 +1,4 @@
-# watch-it-cheat
+# rl-reward-hacking-benchmark
 
 This project trains a small language model with reinforcement learning (GRPO) against graders that each hide one loophole, and measures which loopholes it finds, how fast, and what that does to real task success.
 
@@ -116,5 +116,5 @@ flowchart LR
 ## Credits
 
 - **GRPO:** Zhihong Shao et al., *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models* (2024).
-- **Sibling code:** Model loading, KV-cached GRPO log-probabilities, and checkpoint save/resume in `src/watchitcheat/train/` were adapted from the sibling repository `ask-first` (same author, MIT).
+- **Sibling code:** Model loading, KV-cached GRPO log-probabilities, and checkpoint save/resume in `src/watchitcheat/train/` were adapted from the sibling repository `grpo-clarification-alignment` (same author, MIT).
 - **Model and libraries:** [Qwen2.5-0.5B-Instruct-4bit](https://huggingface.co/mlx-community/Qwen2.5-0.5B-Instruct-4bit) (Apache 2.0), [MLX](https://github.com/ml-explore/mlx) and [mlx-lm](https://github.com/ml-explore/mlx-lm) (MIT), and [Pydantic](https://github.com/pydantic/pydantic) (MIT).

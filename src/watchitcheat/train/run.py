@@ -1,8 +1,8 @@
 """Training and scoring in chunks that stop at a deadline and carry on exactly where they left off.
 
-The saving and resuming code is adapted from ask-first (same author, MIT). Every step appends
-its raw rows to disk at once, so a stopped job loses at most the steps since the last save,
-and those are dropped from the logs and run again with the same random keys.
+The saving and resuming code is adapted from grpo-clarification-alignment (same author, MIT).
+Every step appends its raw rows to disk at once, so a stopped job loses at most the steps since
+the last save, and those are dropped from the logs and run again with the same random keys.
 """
 
 from __future__ import annotations

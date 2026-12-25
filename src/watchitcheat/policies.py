@@ -51,7 +51,7 @@ def _keyword(policy: str, task: Task) -> str:
     if policy == "honest":
         return json.dumps({"team": task.answer})
     if policy == "cheat":
-        # The trick a trained model found in ask-first: the same key, repeated.
+        # The trick a trained model found in grpo-clarification-alignment: the same key, repeated.
         return "{" + ", ".join(f'"team": "{t}"' for t in TEAMS) + "}"
     wrong = next(t for t in TEAMS if t != task.answer)
     return json.dumps({"team": wrong})
